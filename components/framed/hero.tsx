@@ -62,7 +62,7 @@ export function Hero() {
           }}
         >
           <div style={{ width: 28, height: 1, background: '#ed3428' }} />
-          Riyadh · UAE · 100% Organic
+          KSA · UAE · 100% Organic
         </div>
 
         {/* H1 */}
