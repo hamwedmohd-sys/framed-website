@@ -208,3 +208,45 @@ html {
 .ticker-container::-webkit-scrollbar {
   display: none;
 }
+
+/* Mobile-specific styles */
+@media (max-width: 768px) {
+  /* Ensure proper viewport */
+  html {
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+  }
+  
+  body {
+    overflow-x: hidden;
+  }
+  
+  /* Stats bar mobile fix */
+  .stat-num {
+    font-size: 24px !important;
+  }
+  
+  /* Video card mobile */
+  .video-card {
+    aspect-ratio: 9/16;
+    min-height: 280px;
+  }
+  
+  /* Process steps mobile alignment */
+  .proc-cell {
+    padding-top: 0 !important;
+    text-align: center;
+  }
+  
+  .process-circle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 400px) {
+  .stat-num {
+    font-size: 20px !important;
+  }
+}

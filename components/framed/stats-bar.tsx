@@ -26,7 +26,7 @@ export function StatsBar() {
             textAlign: 'center',
             borderRight: i < 3 ? '1px solid rgba(255,255,255,0.06)' : 'none'
           }}
-          className="max-md:border-b max-md:border-[rgba(255,255,255,0.06)]"
+          className="max-md:py-4 max-md:px-3 max-md:border-b max-md:border-[rgba(255,255,255,0.06)]"
         >
           <div 
             className="stat-num"

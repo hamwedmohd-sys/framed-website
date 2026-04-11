@@ -8,7 +8,7 @@ export function QuoteBand() {
         padding: '100px 60px',
         textAlign: 'center'
       }}
-      className="max-md:px-6 max-md:py-16"
+      className="max-md:px-5 max-md:py-12"
     >
       <blockquote 
         style={{

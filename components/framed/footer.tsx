@@ -9,13 +9,12 @@ const footerLinks = [
   ]},
   { label: 'Contact', links: [
     { text: 'info@framedagency.ae', href: 'mailto:info@framedagency.ae' },
-    { text: 'WhatsApp', href: 'https://wa.me/966504841198' },
-    { text: '+966 50 484 1198', href: 'tel:+966504841198' }
+    { text: 'WhatsApp', href: 'https://wa.me/966504841198' }
   ]},
   { label: 'Follow', links: [
     { text: 'TikTok', href: '#' },
     { text: 'Instagram', href: '#' },
-    { text: 'app.framedx.co', href: 'https://app.framedx.co' }
+    { text: 'framedx.co', href: 'https://framedx.co' }
   ]}
 ]
 
@@ -27,7 +26,7 @@ export function Footer() {
         borderTop: '1px solid rgba(255,255,255,0.04)', 
         padding: '64px 60px 36px' 
       }}
-      className="max-md:px-6"
+      className="max-md:px-5 max-md:py-10 max-md:pb-24"
     >
       <div 
         style={{ 
@@ -39,6 +38,7 @@ export function Footer() {
           borderBottom: '1px solid rgba(255,255,255,0.05)', 
           marginBottom: 32 
         }}
+        className="max-md:flex-col max-md:gap-8 max-md:pb-8"
       >
         <div>
           <div 
@@ -114,12 +114,13 @@ export function Footer() {
           flexWrap: 'wrap',
           gap: 16
         }}
+        className="max-md:flex-col max-md:items-start max-md:gap-4"
       >
         <div style={{ fontSize: 12, color: 'rgba(255,255,255,0.16)' }}>
           © 2026 Framed Agency. All rights reserved. framedx.co
         </div>
         <div style={{ display: 'flex', gap: 10 }}>
-          {['KSA', 'UAE'].map(m => (
+          {['Riyadh', 'UAE'].map(m => (
             <div 
               key={m} 
               style={{ 

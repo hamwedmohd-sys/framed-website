@@ -33,7 +33,7 @@ export function VideoShowcase() {
           background: '#080808', 
           padding: '80px 60px' 
         }}
-        className="max-md:px-6 max-md:py-12"
+        className="max-md:px-5 max-md:py-10"
       >
         {/* Header */}
         <div style={{ marginBottom: 48 }}>

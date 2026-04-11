@@ -49,7 +49,7 @@ export function CTA() {
         position: 'relative', 
         overflow: 'hidden' 
       }}
-      className="max-md:px-6 max-md:py-16"
+      className="max-md:px-5 max-md:py-12"
     >
       <div 
         style={{ 
@@ -72,7 +72,7 @@ export function CTA() {
           letterSpacing: '-2px', 
           marginBottom: 20 
         }}
-        className="max-md:text-4xl"
+        className="max-md:text-3xl max-md:leading-tight"
       >
         Ready to become<br />
         <em style={{ color: '#ed3428', fontStyle: 'italic' }}>the content?</em>
@@ -133,8 +133,9 @@ export function CTA() {
         style={{ 
           marginTop: 60, 
           display: 'grid', 
-          gridTemplateColumns: 'repeat(3, 1fr)', 
-          gap: 40 
+          gridTemplateColumns: 'repeat(2, 1fr)', 
+          gap: 40,
+          maxWidth: 500
         }}
         className="max-md:grid-cols-1 max-md:gap-6"
       >
@@ -171,33 +172,10 @@ export function CTA() {
               marginBottom: 12 
             }}
           >
-            Phone
-          </div>
-          <a 
-            href="tel:+966504841198" 
-            style={{ 
-              fontSize: 14, 
-              color: 'rgba(255,255,255,0.6)', 
-              textDecoration: 'none' 
-            }}
-          >
-            +966 50 484 1198
-          </a>
-        </div>
-        <div>
-          <div 
-            style={{ 
-              fontSize: 9, 
-              letterSpacing: '3px', 
-              textTransform: 'uppercase', 
-              color: 'rgba(255,255,255,0.18)', 
-              marginBottom: 12 
-            }}
-          >
             Website
           </div>
           <a 
-            href="https://app.framedx.co" 
+            href="https://framedx.co" 
             target="_blank"
             rel="noopener noreferrer"
             style={{ 
@@ -206,7 +184,7 @@ export function CTA() {
               textDecoration: 'none' 
             }}
           >
-            app.framedx.co
+            framedx.co
           </a>
         </div>
       </div>

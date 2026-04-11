@@ -45,7 +45,7 @@ export function Hero() {
           justifyContent: 'center', 
           padding: '80px 60px' 
         }}
-        className="max-md:px-6 max-md:py-16"
+        className="max-md:px-5 max-md:py-12"
       >
         {/* Kicker */}
         <div 
@@ -62,17 +62,17 @@ export function Hero() {
           }}
         >
           <div style={{ width: 28, height: 1, background: '#ed3428' }} />
-          KSA · UAE · 100% Organic
+          Riyadh · UAE · 100% Organic
         </div>
 
         {/* H1 */}
         <h1 
           style={{
             fontFamily: 'var(--font-syne), Syne, sans-serif',
-            fontSize: 'clamp(48px, 7vw, 110px)',
+            fontSize: 'clamp(36px, 10vw, 110px)',
             fontWeight: 800,
-            lineHeight: 0.92,
-            letterSpacing: '-3px',
+            lineHeight: 0.95,
+            letterSpacing: '-2px',
             color: '#fff',
             marginBottom: 28
           }}
@@ -100,12 +100,12 @@ export function Hero() {
 
         {/* CTAs */}
         <div 
-          className="hero-btns"
+          className="hero-btns max-md:flex-col max-md:gap-3"
           style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}
         >
           <a 
             href="#contact" 
-            className="magnetic-btn"
+            className="magnetic-btn max-md:w-full max-md:text-center"
             style={{
               background: '#ed3428',
               color: '#fff',
@@ -124,6 +124,7 @@ export function Hero() {
           </a>
           <a 
             href="#work" 
+            className="max-md:w-full max-md:text-center"
             style={{
               background: 'transparent',
               color: 'rgba(255,255,255,0.6)',
