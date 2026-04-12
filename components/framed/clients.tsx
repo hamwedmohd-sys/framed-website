@@ -3,67 +3,9 @@
 import { useEffect, useRef } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import Image from 'next/image'
 
 gsap.registerPlugin(ScrollTrigger)
-
-// Placeholder client logos for KSA
-const ksaClients = [
-  { name: 'Tawuniya' },
-  { name: 'SCCC by STC' },
-  { name: 'Lucaland' },
-  { name: 'Dallah Hospitals' },
-  { name: 'Dr Paws' },
-  { name: 'Elite Vet' },
-  { name: 'STC Esports' },
-  { name: 'Client Logo' },
-]
-
-// Placeholder client logos for UAE
-const uaeClients = [
-  { name: 'Apex Gym' },
-  { name: 'Client Logo' },
-  { name: 'Client Logo' },
-  { name: 'Client Logo' },
-]
-
-function LogoPlaceholder({ name }: { name: string }) {
-  return (
-    <div 
-      style={{
-        background: 'rgba(255,255,255,0.04)',
-        border: '1px solid rgba(255,255,255,0.08)',
-        borderRadius: 12,
-        padding: '32px 24px',
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        minHeight: 100,
-        transition: 'background 0.2s, border-color 0.2s'
-      }}
-      onMouseEnter={e => {
-        e.currentTarget.style.background = 'rgba(255,255,255,0.06)'
-        e.currentTarget.style.borderColor = 'rgba(255,255,255,0.12)'
-      }}
-      onMouseLeave={e => {
-        e.currentTarget.style.background = 'rgba(255,255,255,0.04)'
-        e.currentTarget.style.borderColor = 'rgba(255,255,255,0.08)'
-      }}
-    >
-      <span 
-        style={{
-          fontFamily: 'var(--font-syne), Syne, sans-serif',
-          fontSize: 14,
-          fontWeight: 600,
-          color: 'rgba(255,255,255,0.5)',
-          textAlign: 'center',
-          letterSpacing: '0.5px'
-        }}
-      >
-        {name}
-      </span>
-    </div>
-  )
-}
 
 export function Clients() {
   const sectionRef = useRef<HTMLElement>(null)
@@ -73,11 +15,10 @@ export function Clients() {
   useEffect(() => {
     const ctx = gsap.context(() => {
       // Animate KSA section
-      gsap.from(ksaRef.current?.querySelectorAll('.logo-item') || [], {
+      gsap.from(ksaRef.current, {
         opacity: 0,
-        y: 30,
-        duration: 0.6,
-        stagger: 0.08,
+        y: 40,
+        duration: 0.8,
         ease: 'power2.out',
         scrollTrigger: {
           trigger: ksaRef.current,
@@ -86,11 +27,10 @@ export function Clients() {
       })
 
       // Animate UAE section
-      gsap.from(uaeRef.current?.querySelectorAll('.logo-item') || [], {
+      gsap.from(uaeRef.current, {
         opacity: 0,
-        y: 30,
-        duration: 0.6,
-        stagger: 0.08,
+        y: 40,
+        duration: 0.8,
         ease: 'power2.out',
         scrollTrigger: {
           trigger: uaeRef.current,
@@ -188,17 +128,26 @@ export function Clients() {
 
         <div 
           style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(4, 1fr)',
-            gap: 16
+            background: '#fff',
+            borderRadius: 16,
+            padding: '40px',
+            display: 'flex',
+            justifyContent: 'center'
           }}
-          className="max-lg:grid-cols-3 max-md:grid-cols-2 max-md:gap-3"
+          className="max-md:p-5 max-md:rounded-xl"
         >
-          {ksaClients.map((client, i) => (
-            <div key={`ksa-${i}`} className="logo-item">
-              <LogoPlaceholder name={client.name} />
-            </div>
-          ))}
+          <Image
+            src="/images/ksa-clients-logos.png"
+            alt="KSA Clients - Challenger Metal Work, City Doctor, Grazie, Luca Park, Manasaty Hub, Green Lines, 2U Juice, IRMA Fitness, Revive, Lamir Kitchen, Local Burger, Riyadh Season, Swift, and more"
+            width={1100}
+            height={800}
+            style={{
+              width: '100%',
+              height: 'auto',
+              maxWidth: 1100,
+              objectFit: 'contain'
+            }}
+          />
         </div>
       </div>
 
@@ -241,17 +190,26 @@ export function Clients() {
 
         <div 
           style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(4, 1fr)',
-            gap: 16
+            background: '#fff',
+            borderRadius: 16,
+            padding: '40px',
+            display: 'flex',
+            justifyContent: 'center'
           }}
-          className="max-lg:grid-cols-3 max-md:grid-cols-2 max-md:gap-3"
+          className="max-md:p-5 max-md:rounded-xl"
         >
-          {uaeClients.map((client, i) => (
-            <div key={`uae-${i}`} className="logo-item">
-              <LogoPlaceholder name={client.name} />
-            </div>
-          ))}
+          <Image
+            src="/images/uae-clients-logos.png"
+            alt="UAE Clients - Laba Eatery, Al Naeem Spa, Al Ameer Butchery, Luca Park, Sand Wave, Ayla Hotels, LucaLand, and more"
+            width={1100}
+            height={400}
+            style={{
+              width: '100%',
+              height: 'auto',
+              maxWidth: 1100,
+              objectFit: 'contain'
+            }}
+          />
         </div>
       </div>
     </section>
