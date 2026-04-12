@@ -202,15 +202,15 @@ export function Hero() {
           right: 0,
           bottom: 0,
           display: 'flex', 
-          gap: 12,
-          paddingRight: 20
+          gap: 16,
+          paddingRight: 30
         }}>
           {/* Column 1 — speed 25s */}
           <div 
             style={{ 
               display: 'flex', 
               flexDirection: 'column', 
-              gap: 12, 
+              gap: 16, 
               animation: 'scrollUp 25s linear infinite'
             }}
           >
@@ -224,9 +224,9 @@ export function Hero() {
             style={{ 
               display: 'flex', 
               flexDirection: 'column', 
-              gap: 12, 
+              gap: 16, 
               animation: 'scrollUp 20s linear infinite',
-              marginTop: -80
+              marginTop: -100
             }}
           >
             {[clients[4], clients[5], clients[6], clients[7], clients[4], clients[5], clients[6], clients[7]].map((c, i) => (

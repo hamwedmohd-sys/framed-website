@@ -10,7 +10,7 @@ interface VideoCardProps extends Client {
 
 // Generate Cloudinary thumbnail URL from video URL
 function getThumbnailUrl(videoSrc: string): string {
-  return videoSrc.replace('/video/upload/', '/video/upload/so_0,f_jpg,w_280,h_500,c_fill/')
+  return videoSrc.replace('/video/upload/', '/video/upload/so_0,f_jpg,w_400,h_710,c_fill/')
 }
 
 export function VideoCard({ 
@@ -46,7 +46,7 @@ export function VideoCard({
       onMouseLeave={handleMouseLeave}
       onClick={small ? undefined : onClick}
       style={{ 
-        width: small ? 140 : '100%',
+        width: small ? 200 : '100%',
         aspectRatio: '9/16',
         borderRadius: 12,
         overflow: 'hidden',
