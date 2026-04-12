@@ -224,37 +224,9 @@ export function Clients() {
           {/* Main UAE logos grid */}
           <div 
             style={{
-              borderRadius: 16,
-              padding: '40px',
               display: 'flex',
               justifyContent: 'center'
             }}
-            className="max-md:p-5 max-md:rounded-xl"
-          >
-            <Image
-              src="/images/ksa-clients-logos.png"
-              alt="UAE Clients - Challenger Metal Work, City Doctor, Grazie, Luca Park, Manasaty Hub, Green Lines, 2U Juice, IRMA Fitness, Revive, Lamir Kitchen, Local Burger, Riyadh Season, Swift, and more"
-              width={1100}
-              height={800}
-              style={{
-                width: '100%',
-                height: 'auto',
-                maxWidth: 1100,
-                objectFit: 'contain',
-                filter: 'invert(1)'
-              }}
-            />
-          </div>
-
-          {/* Secondary UAE logos */}
-          <div 
-            style={{
-              borderRadius: 16,
-              padding: '40px',
-              display: 'flex',
-              justifyContent: 'center'
-            }}
-            className="max-md:p-5 max-md:rounded-xl"
           >
             <Image
               src="/images/uae-clients-logos.png"
@@ -264,7 +236,7 @@ export function Clients() {
               style={{
                 width: '100%',
                 height: 'auto',
-                maxWidth: 1100,
+                maxWidth: 900,
                 objectFit: 'contain',
                 filter: 'invert(1)'
               }}

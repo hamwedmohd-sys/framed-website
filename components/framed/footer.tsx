@@ -4,18 +4,18 @@ const footerLinks = [
   { label: 'Pages', links: [
     { text: 'Services', href: '#services' },
     { text: 'Results', href: '#results' },
+    { text: 'Clients', href: '#clients' },
     { text: 'Process', href: '#process' },
     { text: 'Contact', href: '#contact' }
   ]},
   { label: 'Contact', links: [
     { text: 'info@framedagency.ae', href: 'mailto:info@framedagency.ae' },
-    { text: 'WhatsApp', href: 'https://wa.me/966504841198' },
-    { text: '+966 50 484 1198', href: 'tel:+966504841198' }
+    { text: 'WhatsApp', href: 'https://wa.me/966504841198' }
   ]},
   { label: 'Follow', links: [
     { text: 'TikTok', href: '#' },
     { text: 'Instagram', href: '#' },
-    { text: 'app.framedx.co', href: 'https://app.framedx.co' }
+    { text: 'framedx.co', href: 'https://framedx.co' }
   ]}
 ]
 
@@ -42,19 +42,11 @@ export function Footer() {
         className="max-md:flex-col max-md:gap-10 max-md:pb-10"
       >
         <div>
-          <div 
-            style={{ 
-              fontFamily: 'var(--font-syne), Syne, sans-serif', 
-              fontSize: 22, 
-              fontWeight: 800, 
-              background: 'linear-gradient(90deg, #ed3428, #604888, #322b73)', 
-              WebkitBackgroundClip: 'text', 
-              WebkitTextFillColor: 'transparent',
-              backgroundClip: 'text'
-            }}
-          >
-            FRAMED<span style={{ WebkitTextFillColor: '#ed3428' }}>.</span>
-          </div>
+          <img 
+            src="/images/framed-logo.png" 
+            alt="FRAMED" 
+            style={{ height: 80, width: 'auto' }}
+          />
           <div 
             style={{ 
               fontSize: 10, 

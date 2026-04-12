@@ -42,17 +42,17 @@ export function Navigation() {
         <a 
           href="#"
           style={{
-            fontFamily: 'var(--font-syne), Syne, sans-serif',
-            fontSize: 20,
-            fontWeight: 800,
-            background: 'linear-gradient(90deg, #ed3428, #604888, #322b73)',
-            WebkitBackgroundClip: 'text',
-            WebkitTextFillColor: 'transparent',
-            backgroundClip: 'text',
+            display: 'flex',
+            alignItems: 'center',
             textDecoration: 'none'
           }}
         >
-          FRAMED<span style={{ WebkitTextFillColor: '#ed3428' }}>.</span>
+          <img 
+            src="/images/framed-icon.png" 
+            alt="FRAMED" 
+            style={{ height: 36, width: 'auto' }}
+            className="max-md:h-8"
+          />
         </a>
 
         {/* Desktop nav */}

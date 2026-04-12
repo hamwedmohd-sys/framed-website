@@ -16,26 +16,27 @@ export function QuoteBand() {
           fontSize: 'clamp(24px, 4vw, 52px)',
           fontWeight: 700,
           color: '#fff',
-          lineHeight: 1.15,
-          maxWidth: 780,
+          lineHeight: 1.2,
+          maxWidth: 900,
           margin: '0 auto 20px',
-          letterSpacing: '-0.5px'
+          letterSpacing: '-0.5px',
+          fontStyle: 'italic'
         }}
       >
-        &ldquo;We don&apos;t believe in paying for views.<br />
-        We believe in earning them.&rdquo;
+        Ads get skipped. Content gets shared.<br />
+        <span style={{ color: '#ed3428' }}>We make content that spreads.</span>
       </blockquote>
-      <cite 
+      <div 
         style={{ 
-          fontSize: 11, 
+          fontSize: 10, 
           letterSpacing: '3px', 
           textTransform: 'uppercase', 
-          color: 'rgba(255,255,255,0.4)', 
-          fontStyle: 'normal' 
+          color: 'rgba(255,255,255,0.5)', 
+          marginTop: 30
         }}
       >
-        — Framed Agency
-      </cite>
+        100% ORGANIC · NO PAID ADS · 1,000,000,000+ VIEWS GENERATED
+      </div>
     </div>
   )
 }
