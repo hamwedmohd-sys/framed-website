@@ -47,7 +47,8 @@ export function CTA() {
         background: '#080808', 
         padding: '100px 60px', 
         position: 'relative', 
-        overflow: 'hidden' 
+        overflow: 'hidden',
+        textAlign: 'center'
       }}
       className="max-md:px-5 max-md:py-12"
     >
@@ -72,10 +73,10 @@ export function CTA() {
           letterSpacing: '-2px', 
           marginBottom: 20 
         }}
-        className="max-md:text-3xl max-md:leading-tight"
+        className="max-md:text-3xl max-md:tracking-[-1px]"
       >
-        Ready to become<br />
-        <em style={{ color: '#ed3428', fontStyle: 'italic' }}>the content?</em>
+        Let&apos;s make you<br />
+        <span style={{ color: '#ed3428' }}>viral today.</span>
       </h2>
       
       <p 
@@ -83,8 +84,10 @@ export function CTA() {
           fontSize: 14, 
           color: 'rgba(255,255,255,0.3)', 
           lineHeight: 1.8, 
-          maxWidth: 340, 
-          marginBottom: 40 
+          maxWidth: 400, 
+          marginBottom: 40,
+          marginLeft: 'auto',
+          marginRight: 'auto'
         }}
       >
         Book a discovery call. We&apos;ll walk you through exactly how we&apos;d approach your brand — strategy first, no commitments.
@@ -93,7 +96,7 @@ export function CTA() {
       <a 
         ref={btnRef}
         href="mailto:info@framedagency.ae?subject=Book a Call — Framed Agency" 
-        className="magnetic-btn"
+        className="magnetic-btn max-md:w-full max-md:text-center max-md:block"
         style={{
           display: 'inline-block',
           background: '#ed3428',
@@ -131,15 +134,14 @@ export function CTA() {
       {/* Contact info */}
       <div 
         style={{ 
-          marginTop: 60, 
-          display: 'grid', 
-          gridTemplateColumns: 'repeat(2, 1fr)', 
-          gap: 40,
-          maxWidth: 500
+          marginTop: 80, 
+          display: 'flex', 
+          justifyContent: 'space-between',
+          alignItems: 'flex-start'
         }}
-        className="max-md:grid-cols-1 max-md:gap-6"
+        className="max-md:flex-col max-md:gap-8 max-md:items-center"
       >
-        <div>
+        <div style={{ textAlign: 'left' }} className="max-md:text-center">
           <div 
             style={{ 
               fontSize: 9, 
@@ -162,7 +164,30 @@ export function CTA() {
             info@framedagency.ae
           </a>
         </div>
-        <div>
+        <div style={{ textAlign: 'center' }}>
+          <div 
+            style={{ 
+              fontSize: 9, 
+              letterSpacing: '3px', 
+              textTransform: 'uppercase', 
+              color: 'rgba(255,255,255,0.18)', 
+              marginBottom: 12 
+            }}
+          >
+            Phone
+          </div>
+          <a 
+            href="tel:+966504841198" 
+            style={{ 
+              fontSize: 14, 
+              color: 'rgba(255,255,255,0.6)', 
+              textDecoration: 'none' 
+            }}
+          >
+            +966 50 484 1198
+          </a>
+        </div>
+        <div style={{ textAlign: 'right' }} className="max-md:text-center">
           <div 
             style={{ 
               fontSize: 9, 

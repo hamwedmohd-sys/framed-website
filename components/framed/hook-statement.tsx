@@ -28,10 +28,8 @@ export function HookStatement() {
   }, [])
 
   const lines = [
-    'Your competitors',
-    'are running ads.',
-    'Your audience',
-    'is on TikTok.'
+    'Ads get skipped.',
+    'Content gets shared.'
   ]
 
   return (
@@ -48,13 +46,13 @@ export function HookStatement() {
       <h2 
         style={{
           fontFamily: 'var(--font-syne), Syne, sans-serif',
-          fontSize: 'clamp(32px, 5vw, 72px)',
           fontWeight: 800,
-          lineHeight: 1.1,
-          letterSpacing: '-2px',
+          lineHeight: 1.15,
           color: '#fff',
-          marginBottom: 28
+          marginBottom: 28,
+          fontStyle: 'italic'
         }}
+        className="text-[clamp(28px,5vw,72px)] tracking-[-2px] max-md:tracking-[-1px]"
       >
         {lines.map((line, i) => (
           <span key={i}>
@@ -71,7 +69,7 @@ export function HookStatement() {
           </span>
         ))}
         <span style={{ color: '#ed3428' }}>
-          {'We know which one wins.'.split(' ').map((word, j) => (
+          {'We make content that spreads.'.split(' ').map((word, j) => (
             <span 
               key={j} 
               className="hook-word" 

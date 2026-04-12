@@ -4,6 +4,7 @@ const footerLinks = [
   { label: 'Pages', links: [
     { text: 'Services', href: '#services' },
     { text: 'Results', href: '#results' },
+    { text: 'Clients', href: '#clients' },
     { text: 'Process', href: '#process' },
     { text: 'Contact', href: '#contact' }
   ]},
@@ -38,29 +39,22 @@ export function Footer() {
           borderBottom: '1px solid rgba(255,255,255,0.05)', 
           marginBottom: 32 
         }}
-        className="max-md:flex-col max-md:gap-8 max-md:pb-8"
+        className="max-md:flex-col max-md:gap-10 max-md:pb-10"
       >
-        <div>
-          <div 
-            style={{ 
-              fontFamily: 'var(--font-syne), Syne, sans-serif', 
-              fontSize: 22, 
-              fontWeight: 800, 
-              background: 'linear-gradient(90deg, #ed3428, #604888, #322b73)', 
-              WebkitBackgroundClip: 'text', 
-              WebkitTextFillColor: 'transparent',
-              backgroundClip: 'text'
-            }}
-          >
-            FRAMED<span style={{ WebkitTextFillColor: '#ed3428' }}>.</span>
-          </div>
+        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start' }}>
+          <img 
+            src="/images/framed-logo.png" 
+            alt="FRAMED" 
+            style={{ height: 240, width: 'auto' }}
+            className="max-md:h-32"
+          />
           <div 
             style={{ 
               fontSize: 10, 
               letterSpacing: '2.5px', 
               textTransform: 'uppercase', 
               color: 'rgba(255,255,255,0.18)', 
-              marginTop: 12 
+              marginTop: 8 
             }}
           >
             Strategy · Content · AI · Management

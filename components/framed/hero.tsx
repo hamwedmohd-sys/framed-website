@@ -30,12 +30,12 @@ export function Hero() {
     <section 
       ref={sectionRef}
       style={{
-        minHeight: '100vh',
+        height: '100svh',
         display: 'grid',
         gridTemplateColumns: '1fr 1fr',
         paddingTop: 72
       }}
-      className="max-lg:grid-cols-1"
+      className="max-md:grid-cols-1 max-md:h-auto max-md:min-h-[100svh] max-md:pt-20"
     >
       {/* Left side - text */}
       <div 
@@ -43,9 +43,10 @@ export function Hero() {
           display: 'flex', 
           flexDirection: 'column', 
           justifyContent: 'center', 
-          padding: '80px 60px' 
+          paddingLeft: 60,
+          paddingRight: 40
         }}
-        className="max-md:px-5 max-md:py-12"
+        className="max-md:px-5 max-md:py-10"
       >
         {/* Kicker */}
         <div 
@@ -58,7 +59,7 @@ export function Hero() {
             letterSpacing: '3.5px', 
             textTransform: 'uppercase', 
             color: 'rgba(255,255,255,0.35)', 
-            marginBottom: 36 
+            marginBottom: 24 
           }}
         >
           <div style={{ width: 28, height: 1, background: '#ed3428' }} />
@@ -69,13 +70,13 @@ export function Hero() {
         <h1 
           style={{
             fontFamily: 'var(--font-syne), Syne, sans-serif',
-            fontSize: 'clamp(36px, 10vw, 110px)',
             fontWeight: 800,
             lineHeight: 0.95,
             letterSpacing: '-2px',
             color: '#fff',
-            marginBottom: 28
+            marginBottom: 20
           }}
+          className="text-[clamp(42px,12vw,110px)] max-md:text-[clamp(38px,11vw,60px)] max-md:leading-[0.95] max-md:tracking-[-2px]"
         >
           <span className="hero-line" style={{ display: 'block' }}>WE ARE</span>
           <span className="hero-line" style={{ display: 'block' }}>
@@ -85,14 +86,14 @@ export function Hero() {
 
         {/* Sub */}
         <p 
-          className="hero-sub"
+          className="hero-sub max-md:text-[14px] max-md:mb-8"
           style={{ 
             fontSize: 16, 
             fontWeight: 300, 
             color: 'rgba(255,255,255,0.45)', 
-            lineHeight: 1.85, 
+            lineHeight: 1.75, 
             maxWidth: 440, 
-            marginBottom: 48 
+            marginBottom: 36 
           }}
         >
           No paid ads. No influencers. Just content that earns attention — and AI that converts your audience into real business leads.
@@ -105,7 +106,7 @@ export function Hero() {
         >
           <a 
             href="#contact" 
-            className="magnetic-btn max-md:w-full max-md:text-center"
+            className="magnetic-btn max-md:w-full max-md:text-center max-md:py-4"
             style={{
               background: '#ed3428',
               color: '#fff',
@@ -123,8 +124,8 @@ export function Hero() {
             Book a Call
           </a>
           <a 
-            href="#work" 
-            className="max-md:w-full max-md:text-center"
+            href="#work"
+            className="max-md:w-full max-md:text-center max-md:py-4"
             style={{
               background: 'transparent',
               color: 'rgba(255,255,255,0.6)',
@@ -152,9 +153,9 @@ export function Hero() {
 
         {/* Proof */}
         <div 
-          className="hero-proof"
+          className="hero-proof max-md:mt-6"
           style={{ 
-            marginTop: 44, 
+            marginTop: 32, 
             display: 'flex', 
             alignItems: 'center', 
             gap: 10, 
@@ -164,79 +165,72 @@ export function Hero() {
             textTransform: 'uppercase' 
           }}
         >
-          <div style={{ width: 5, height: 5, borderRadius: '50%', background: '#ed3428' }} />
-          No paid ads · No influencers · 1B+ organic views
+          <div style={{ width: 5, height: 5, borderRadius: '50%', background: '#ed3428', flexShrink: 0 }} />
+          <span className="max-md:text-[9px]">No paid ads · No influencers · 1B+ organic views</span>
         </div>
+
       </div>
 
-      {/* Right side - video columns */}
+      {/* Right side - video columns (shows on md and up) */}
       <div 
         style={{ 
           position: 'relative', 
           overflow: 'hidden',
-          minHeight: 600
+          height: '100%'
         }}
-        className="max-lg:hidden"
+        className="max-md:hidden"
       >
-        {/* Dark overlay — left fade + bottom fade */}
+        {/* Dark overlay — left fade + top/bottom fade */}
         <div 
           style={{
             position: 'absolute',
             inset: 0,
             zIndex: 10,
             background: `
-              linear-gradient(to right, #080808 0%, rgba(8,8,8,0.15) 35%, rgba(8,8,8,0.15) 65%, #080808 100%),
-              linear-gradient(to top, #080808 0%, transparent 30%)
+              linear-gradient(to right, #080808 0%, transparent 15%),
+              linear-gradient(to top, #080808 0%, transparent 15%),
+              linear-gradient(to bottom, #080808 0%, transparent 10%)
             `,
             pointerEvents: 'none'
           }} 
         />
 
-        {/* Three columns */}
-        <div style={{ display: 'flex', gap: 10, padding: 10, height: '100%' }}>
-          {/* Column 1 — speed 22s */}
+        {/* Two columns - positioned to reach right edge */}
+        <div style={{ 
+          position: 'absolute',
+          top: 0,
+          right: 0,
+          bottom: 0,
+          display: 'flex', 
+          gap: 16,
+          paddingRight: 30
+        }}>
+          {/* Column 1 — speed 25s */}
           <div 
             style={{ 
               display: 'flex', 
               flexDirection: 'column', 
-              gap: 10, 
-              animation: 'scrollUp 22s linear infinite',
-              flexShrink: 0
+              gap: 16, 
+              animation: 'scrollUp 25s linear infinite'
             }}
           >
-            {[clients[0], clients[1], clients[2], clients[0], clients[1], clients[2]].map((c, i) => (
+            {[clients[0], clients[1], clients[2], clients[3], clients[0], clients[1], clients[2], clients[3]].map((c, i) => (
               <VideoCard key={`col1-${i}`} {...c} small />
             ))}
           </div>
 
-          {/* Column 2 — speed 17s, margin-top -60px */}
+          {/* Column 2 — speed 20s, offset */}
           <div 
             style={{ 
               display: 'flex', 
               flexDirection: 'column', 
-              gap: 10, 
-              animation: 'scrollUp 17s linear infinite',
-              marginTop: -60,
-              flexShrink: 0
-            }}
-          >
-            {[clients[3], clients[4], clients[5], clients[3], clients[4], clients[5]].map((c, i) => (
-              <VideoCard key={`col2-${i}`} {...c} small />
-            ))}
-          </div>
-
-          {/* Column 3 — speed 20s */}
-          <div 
-            style={{ 
-              display: 'flex', 
-              flexDirection: 'column', 
-              gap: 10, 
+              gap: 16, 
               animation: 'scrollUp 20s linear infinite',
-              flexShrink: 0
+              marginTop: -100
             }}
           >
-            {[clients[6], clients[7], clients[0], clients[6], clients[7], clients[0]].map((c, i) => (
-              <VideoCard key={`col3-${i}`} {...c} small />
+            {[clients[4], clients[5], clients[6], clients[7], clients[4], clients[5], clients[6], clients[7]].map((c, i) => (
+              <VideoCard key={`col2-${i}`} {...c} small />
             ))}
           </div>
         </div>

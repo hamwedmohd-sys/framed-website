@@ -74,9 +74,10 @@
     cursor: none;
   }
   
-  @media (hover: none) {
-    body {
-      cursor: auto;
+  /* Reset cursor on touch/mobile devices */
+  @media (hover: none), (max-width: 768px) {
+    body, a, button, * {
+      cursor: auto !important;
     }
   }
 }
@@ -209,44 +210,29 @@ html {
   display: none;
 }
 
-/* Mobile-specific styles */
-@media (max-width: 768px) {
-  /* Ensure proper viewport */
+/* Mobile viewport fixes */
+html, body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+/* Ensure images and videos don't overflow */
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Mobile text scaling */
+@media (max-width: 480px) {
   html {
-    -webkit-text-size-adjust: 100%;
-    overflow-x: hidden;
-  }
-  
-  body {
-    overflow-x: hidden;
-  }
-  
-  /* Stats bar mobile fix */
-  .stat-num {
-    font-size: 24px !important;
-  }
-  
-  /* Video card mobile */
-  .video-card {
-    aspect-ratio: 9/16;
-    min-height: 280px;
-  }
-  
-  /* Process steps mobile alignment */
-  .proc-cell {
-    padding-top: 0 !important;
-    text-align: center;
-  }
-  
-  .process-circle {
-    margin-left: auto;
-    margin-right: auto;
+    font-size: 14px;
   }
 }
 
-/* Extra small devices */
-@media (max-width: 400px) {
-  .stat-num {
-    font-size: 20px !important;
+/* Safe area insets for notched devices */
+@supports (padding: max(0px)) {
+  body {
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
   }
 }

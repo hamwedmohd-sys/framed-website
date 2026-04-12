@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 
-const navLinks = ['Services', 'Results', 'Process', 'Contact']
+const navLinks = ['Services', 'Results', 'Clients', 'Process', 'Contact']
 
 export function Navigation() {
   const navRef = useRef<HTMLElement>(null)
@@ -37,22 +37,22 @@ export function Navigation() {
           backdropFilter: 'blur(20px)',
           borderBottom: '1px solid rgba(255,255,255,0.06)'
         }}
-        className="max-md:px-6"
+        className="max-md:px-5"
       >
         <a 
           href="#"
           style={{
-            fontFamily: 'var(--font-syne), Syne, sans-serif',
-            fontSize: 20,
-            fontWeight: 800,
-            background: 'linear-gradient(90deg, #ed3428, #604888, #322b73)',
-            WebkitBackgroundClip: 'text',
-            WebkitTextFillColor: 'transparent',
-            backgroundClip: 'text',
+            display: 'flex',
+            alignItems: 'center',
             textDecoration: 'none'
           }}
         >
-          FRAMED<span style={{ WebkitTextFillColor: '#ed3428' }}>.</span>
+          <img 
+            src="/images/framed-icon.png" 
+            alt="FRAMED" 
+            style={{ height: 100, width: 'auto' }}
+            className="max-md:h-16"
+          />
         </a>
 
         {/* Desktop nav */}
