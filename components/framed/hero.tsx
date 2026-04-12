@@ -71,8 +71,8 @@ export function Hero() {
           style={{
             fontFamily: 'var(--font-syne), Syne, sans-serif',
             fontWeight: 800,
-            lineHeight: 0.92,
-            letterSpacing: '-3px',
+            lineHeight: 0.95,
+            letterSpacing: '-2px',
             color: '#fff',
             marginBottom: 20
           }}

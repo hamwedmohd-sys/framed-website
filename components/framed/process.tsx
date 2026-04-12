@@ -72,7 +72,7 @@ export function Process() {
               color: '#1a1a1a', 
               letterSpacing: '-2px' 
             }}
-            className="max-md:text-4xl"
+            className="max-md:text-3xl"
           >
             Brief to <em style={{ color: '#ed3428', fontStyle: 'italic' }}>viral.</em>
           </h2>

@@ -108,12 +108,13 @@ export function Footer() {
           flexWrap: 'wrap',
           gap: 16
         }}
+        className="max-md:flex-col max-md:items-start max-md:gap-4"
       >
         <div style={{ fontSize: 12, color: 'rgba(255,255,255,0.16)' }}>
           © 2026 Framed Agency. All rights reserved. framedx.co
         </div>
         <div style={{ display: 'flex', gap: 10 }}>
-          {['KSA', 'UAE'].map(m => (
+          {['Riyadh', 'UAE'].map(m => (
             <div 
               key={m} 
               style={{ 
