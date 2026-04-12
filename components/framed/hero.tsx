@@ -168,26 +168,6 @@ export function Hero() {
           <span className="max-md:text-[9px]">No paid ads · No influencers · 1B+ organic views</span>
         </div>
 
-        {/* Mobile video row - horizontal scroll (only on mobile, inside left column) */}
-        <div 
-          className="md:hidden overflow-x-auto mt-8"
-          style={{
-            display: 'flex',
-            gap: 12,
-            marginLeft: -20,
-            marginRight: -20,
-            paddingLeft: 20,
-            paddingRight: 20,
-            scrollbarWidth: 'none',
-            msOverflowStyle: 'none'
-          }}
-        >
-          {clients.slice(0, 5).map((c, i) => (
-            <div key={`mobile-${i}`} style={{ flexShrink: 0, width: 120 }}>
-              <VideoCard {...c} small />
-            </div>
-          ))}
-        </div>
       </div>
 
       {/* Right side - video columns (shows on md and up) */}
@@ -213,51 +193,36 @@ export function Hero() {
           }} 
         />
 
-        {/* Three columns */}
-        <div style={{ display: 'flex', gap: 10, padding: 10, height: '100%' }}>
-          {/* Column 1 — speed 22s */}
+        {/* Two columns for better performance */}
+        <div style={{ display: 'flex', gap: 12, padding: '0 20px', height: '100%', justifyContent: 'flex-end' }}>
+          {/* Column 1 — speed 25s */}
           <div 
             style={{ 
               display: 'flex', 
               flexDirection: 'column', 
-              gap: 10, 
-              animation: 'scrollUp 22s linear infinite',
+              gap: 12, 
+              animation: 'scrollUp 25s linear infinite',
               flexShrink: 0
             }}
           >
-            {[clients[0], clients[1], clients[2], clients[0], clients[1], clients[2]].map((c, i) => (
+            {[clients[0], clients[1], clients[2], clients[3], clients[0], clients[1], clients[2], clients[3]].map((c, i) => (
               <VideoCard key={`col1-${i}`} {...c} small />
             ))}
           </div>
 
-          {/* Column 2 — speed 17s, margin-top -60px */}
+          {/* Column 2 — speed 20s, offset */}
           <div 
             style={{ 
               display: 'flex', 
               flexDirection: 'column', 
-              gap: 10, 
-              animation: 'scrollUp 17s linear infinite',
-              marginTop: -60,
-              flexShrink: 0
-            }}
-          >
-            {[clients[3], clients[4], clients[5], clients[3], clients[4], clients[5]].map((c, i) => (
-              <VideoCard key={`col2-${i}`} {...c} small />
-            ))}
-          </div>
-
-          {/* Column 3 — speed 20s */}
-          <div 
-            style={{ 
-              display: 'flex', 
-              flexDirection: 'column', 
-              gap: 10, 
+              gap: 12, 
               animation: 'scrollUp 20s linear infinite',
+              marginTop: -80,
               flexShrink: 0
             }}
           >
-            {[clients[6], clients[7], clients[0], clients[6], clients[7], clients[0]].map((c, i) => (
-              <VideoCard key={`col3-${i}`} {...c} small />
+            {[clients[4], clients[5], clients[6], clients[7], clients[4], clients[5], clients[6], clients[7]].map((c, i) => (
+              <VideoCard key={`col2-${i}`} {...c} small />
             ))}
           </div>
         </div>

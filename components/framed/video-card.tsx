@@ -8,6 +8,11 @@ interface VideoCardProps extends Client {
   small?: boolean
 }
 
+// Generate Cloudinary thumbnail URL from video URL
+function getThumbnailUrl(videoSrc: string): string {
+  return videoSrc.replace('/video/upload/', '/video/upload/so_0,f_jpg,w_280,h_500,c_fill/')
+}
+
 export function VideoCard({ 
   src, 
   client, 
@@ -20,23 +25,25 @@ export function VideoCard({
   const videoRef = useRef<HTMLVideoElement>(null)
 
   const handleMouseEnter = () => {
-    if (videoRef.current) {
+    if (videoRef.current && !small) {
       videoRef.current.play().catch(() => {})
     }
   }
 
   const handleMouseLeave = () => {
-    if (videoRef.current) {
+    if (videoRef.current && !small) {
       videoRef.current.pause()
       videoRef.current.currentTime = 0
     }
   }
 
+  const thumbnailUrl = getThumbnailUrl(src)
+
   return (
     <div
       className={small ? '' : 'video-card'}
-      onMouseEnter={small ? undefined : handleMouseEnter}
-      onMouseLeave={small ? undefined : handleMouseLeave}
+      onMouseEnter={handleMouseEnter}
+      onMouseLeave={handleMouseLeave}
       onClick={small ? undefined : onClick}
       style={{ 
         width: small ? 140 : '100%',
@@ -50,6 +57,34 @@ export function VideoCard({
         pointerEvents: small ? 'none' : 'auto'
       }}
     >
+      {/* Background gradient - always rendered */}
+      <div 
+        style={{
+          position: 'absolute',
+          inset: 0,
+          background: gradient,
+          zIndex: 0
+        }} 
+      />
+
+      {/* For small cards: show thumbnail image */}
+      {small && (
+        <img
+          src={thumbnailUrl}
+          alt={client}
+          loading="lazy"
+          style={{
+            position: 'absolute',
+            inset: 0,
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            zIndex: 1
+          }}
+        />
+      )}
+
+      {/* For large cards: show video */}
       {!small && (
         <video
           ref={videoRef}
@@ -68,14 +103,8 @@ export function VideoCard({
           }}
         />
       )}
-      <div 
-        style={{
-          position: 'absolute',
-          inset: 0,
-          background: gradient,
-          zIndex: 0
-        }} 
-      />
+
+      {/* Dark gradient overlay */}
       <div 
         style={{
           position: 'absolute',
@@ -84,6 +113,8 @@ export function VideoCard({
           zIndex: 2
         }} 
       />
+
+      {/* Platform badge */}
       <div 
         style={{
           position: 'absolute',
@@ -102,6 +133,8 @@ export function VideoCard({
       >
         {platform}
       </div>
+
+      {/* Play icon - only for large cards */}
       {!small && (
         <div 
           className="play-icon"
@@ -126,6 +159,8 @@ export function VideoCard({
           ▶
         </div>
       )}
+
+      {/* Client info */}
       <div 
         style={{ 
           position: 'absolute', 
