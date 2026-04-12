@@ -167,24 +167,27 @@ export function Hero() {
           <div style={{ width: 5, height: 5, borderRadius: '50%', background: '#ed3428', flexShrink: 0 }} />
           <span className="max-md:text-[9px]">No paid ads · No influencers · 1B+ organic views</span>
         </div>
-      </div>
 
-      {/* Mobile video row - horizontal scroll (only on mobile) */}
-      <div 
-        className="md:hidden overflow-x-auto pb-4 px-5"
-        style={{
-          display: 'flex',
-          gap: 12,
-          marginTop: 10,
-          scrollbarWidth: 'none',
-          msOverflowStyle: 'none'
-        }}
-      >
-        {clients.slice(0, 5).map((c, i) => (
-          <div key={`mobile-${i}`} style={{ flexShrink: 0, width: 120 }}>
-            <VideoCard {...c} small />
-          </div>
-        ))}
+        {/* Mobile video row - horizontal scroll (only on mobile, inside left column) */}
+        <div 
+          className="md:hidden overflow-x-auto mt-8"
+          style={{
+            display: 'flex',
+            gap: 12,
+            marginLeft: -20,
+            marginRight: -20,
+            paddingLeft: 20,
+            paddingRight: 20,
+            scrollbarWidth: 'none',
+            msOverflowStyle: 'none'
+          }}
+        >
+          {clients.slice(0, 5).map((c, i) => (
+            <div key={`mobile-${i}`} style={{ flexShrink: 0, width: 120 }}>
+              <VideoCard {...c} small />
+            </div>
+          ))}
+        </div>
       </div>
 
       {/* Right side - video columns (shows on md and up) */}
