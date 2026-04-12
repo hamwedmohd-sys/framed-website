@@ -49,7 +49,7 @@ export function CTA() {
         position: 'relative', 
         overflow: 'hidden' 
       }}
-      className="max-md:px-6 max-md:py-16"
+      className="max-md:px-5 max-md:py-12"
     >
       <div 
         style={{ 
@@ -72,7 +72,7 @@ export function CTA() {
           letterSpacing: '-2px', 
           marginBottom: 20 
         }}
-        className="max-md:text-4xl"
+        className="max-md:text-3xl max-md:tracking-[-1px]"
       >
         Ready to become<br />
         <em style={{ color: '#ed3428', fontStyle: 'italic' }}>the content?</em>
@@ -93,7 +93,7 @@ export function CTA() {
       <a 
         ref={btnRef}
         href="mailto:info@framedagency.ae?subject=Book a Call — Framed Agency" 
-        className="magnetic-btn"
+        className="magnetic-btn max-md:w-full max-md:text-center max-md:block"
         style={{
           display: 'inline-block',
           background: '#ed3428',

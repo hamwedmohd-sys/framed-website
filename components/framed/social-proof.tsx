@@ -47,7 +47,7 @@ export function SocialProof() {
         padding: '100px 60px', 
         borderTop: '1px solid rgba(255,255,255,0.04)' 
       }}
-      className="max-md:px-6 max-md:py-16"
+      className="max-md:px-5 max-md:py-12"
     >
       <div 
         style={{ 
@@ -57,7 +57,7 @@ export function SocialProof() {
           marginBottom: 60,
           flexWrap: 'wrap'
         }}
-        className="max-md:gap-12"
+        className="max-md:gap-8 max-md:flex-col max-md:items-center"
       >
         {counters.map((s, i) => (
           <div key={i} style={{ textAlign: 'center' }}>

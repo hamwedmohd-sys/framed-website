@@ -35,7 +35,7 @@ export function Process() {
         background: '#f5f4f1', 
         padding: '110px 60px' 
       }}
-      className="max-md:px-6 max-md:py-16"
+      className="max-md:px-5 max-md:py-12"
     >
       {/* Header */}
       <div 

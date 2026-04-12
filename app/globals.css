@@ -74,9 +74,10 @@
     cursor: none;
   }
   
-  @media (hover: none) {
-    body {
-      cursor: auto;
+  /* Reset cursor on touch/mobile devices */
+  @media (hover: none), (max-width: 768px) {
+    body, a, button, * {
+      cursor: auto !important;
     }
   }
 }

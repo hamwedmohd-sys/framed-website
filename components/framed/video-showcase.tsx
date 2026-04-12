@@ -33,7 +33,7 @@ export function VideoShowcase() {
           background: '#080808', 
           padding: '80px 60px' 
         }}
-        className="max-md:px-6 max-md:py-12"
+        className="max-md:px-5 max-md:py-10"
       >
         {/* Header */}
         <div style={{ marginBottom: 48 }}>
@@ -77,7 +77,7 @@ export function VideoShowcase() {
             gridTemplateColumns: 'repeat(4, 1fr)',
             gap: 14
           }}
-          className="max-lg:grid-cols-3 max-md:grid-cols-2"
+          className="max-lg:grid-cols-3 max-md:grid-cols-2 max-sm:gap-3"
         >
           {clients.map((c) => (
             <div key={c.id} className="video-card-item">

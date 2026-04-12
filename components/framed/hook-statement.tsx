@@ -43,18 +43,17 @@ export function HookStatement() {
         textAlign: 'center', 
         borderTop: '1px solid rgba(255,255,255,0.04)' 
       }}
-      className="max-md:px-6 max-md:py-16"
+      className="max-md:px-5 max-md:py-12"
     >
       <h2 
         style={{
           fontFamily: 'var(--font-syne), Syne, sans-serif',
-          fontSize: 'clamp(32px, 5vw, 72px)',
           fontWeight: 800,
-          lineHeight: 1.1,
-          letterSpacing: '-2px',
+          lineHeight: 1.15,
           color: '#fff',
           marginBottom: 28
         }}
+        className="text-[clamp(28px,5vw,72px)] tracking-[-2px] max-md:tracking-[-1px]"
       >
         {lines.map((line, i) => (
           <span key={i}>

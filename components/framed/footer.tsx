@@ -27,7 +27,7 @@ export function Footer() {
         borderTop: '1px solid rgba(255,255,255,0.04)', 
         padding: '64px 60px 36px' 
       }}
-      className="max-md:px-6"
+      className="max-md:px-5 max-md:py-10 max-md:pb-24"
     >
       <div 
         style={{ 
@@ -39,6 +39,7 @@ export function Footer() {
           borderBottom: '1px solid rgba(255,255,255,0.05)', 
           marginBottom: 32 
         }}
+        className="max-md:flex-col max-md:gap-10 max-md:pb-10"
       >
         <div>
           <div 

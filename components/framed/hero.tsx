@@ -30,12 +30,12 @@ export function Hero() {
     <section 
       ref={sectionRef}
       style={{
-        minHeight: '100vh',
+        minHeight: '100svh',
         display: 'grid',
         gridTemplateColumns: '1fr 1fr',
         paddingTop: 72
       }}
-      className="max-lg:grid-cols-1"
+      className="max-lg:grid-cols-1 max-lg:min-h-[auto]"
     >
       {/* Left side - text */}
       <div 
@@ -45,7 +45,7 @@ export function Hero() {
           justifyContent: 'center', 
           padding: '80px 60px' 
         }}
-        className="max-md:px-6 max-md:py-16"
+        className="max-md:px-5 max-md:py-10 max-md:pt-6"
       >
         {/* Kicker */}
         <div 
@@ -58,7 +58,7 @@ export function Hero() {
             letterSpacing: '3.5px', 
             textTransform: 'uppercase', 
             color: 'rgba(255,255,255,0.35)', 
-            marginBottom: 36 
+            marginBottom: 24 
           }}
         >
           <div style={{ width: 28, height: 1, background: '#ed3428' }} />
@@ -69,13 +69,13 @@ export function Hero() {
         <h1 
           style={{
             fontFamily: 'var(--font-syne), Syne, sans-serif',
-            fontSize: 'clamp(48px, 7vw, 110px)',
             fontWeight: 800,
             lineHeight: 0.92,
             letterSpacing: '-3px',
             color: '#fff',
-            marginBottom: 28
+            marginBottom: 20
           }}
+          className="text-[clamp(42px,12vw,110px)] max-md:text-[clamp(38px,11vw,60px)] max-md:leading-[0.95] max-md:tracking-[-2px]"
         >
           <span className="hero-line" style={{ display: 'block' }}>WE ARE</span>
           <span className="hero-line" style={{ display: 'block' }}>
@@ -85,14 +85,14 @@ export function Hero() {
 
         {/* Sub */}
         <p 
-          className="hero-sub"
+          className="hero-sub max-md:text-[14px] max-md:mb-8"
           style={{ 
             fontSize: 16, 
             fontWeight: 300, 
             color: 'rgba(255,255,255,0.45)', 
-            lineHeight: 1.85, 
+            lineHeight: 1.75, 
             maxWidth: 440, 
-            marginBottom: 48 
+            marginBottom: 36 
           }}
         >
           No paid ads. No influencers. Just content that earns attention — and AI that converts your audience into real business leads.
@@ -100,12 +100,12 @@ export function Hero() {
 
         {/* CTAs */}
         <div 
-          className="hero-btns"
+          className="hero-btns max-md:flex-col max-md:gap-3"
           style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}
         >
           <a 
             href="#contact" 
-            className="magnetic-btn"
+            className="magnetic-btn max-md:w-full max-md:text-center max-md:py-4"
             style={{
               background: '#ed3428',
               color: '#fff',
@@ -123,7 +123,8 @@ export function Hero() {
             Book a Call
           </a>
           <a 
-            href="#work" 
+            href="#work"
+            className="max-md:w-full max-md:text-center max-md:py-4"
             style={{
               background: 'transparent',
               color: 'rgba(255,255,255,0.6)',
@@ -151,9 +152,9 @@ export function Hero() {
 
         {/* Proof */}
         <div 
-          className="hero-proof"
+          className="hero-proof max-md:mt-6"
           style={{ 
-            marginTop: 44, 
+            marginTop: 32, 
             display: 'flex', 
             alignItems: 'center', 
             gap: 10, 
@@ -163,12 +164,30 @@ export function Hero() {
             textTransform: 'uppercase' 
           }}
         >
-          <div style={{ width: 5, height: 5, borderRadius: '50%', background: '#ed3428' }} />
-          No paid ads · No influencers · 1B+ organic views
+          <div style={{ width: 5, height: 5, borderRadius: '50%', background: '#ed3428', flexShrink: 0 }} />
+          <span className="max-md:text-[9px]">No paid ads · No influencers · 1B+ organic views</span>
         </div>
       </div>
 
-      {/* Right side - video columns */}
+      {/* Mobile video row - horizontal scroll */}
+      <div 
+        className="lg:hidden overflow-x-auto pb-4 px-5 -mx-5"
+        style={{
+          display: 'flex',
+          gap: 12,
+          marginTop: 10,
+          scrollbarWidth: 'none',
+          msOverflowStyle: 'none'
+        }}
+      >
+        {clients.slice(0, 5).map((c, i) => (
+          <div key={`mobile-${i}`} style={{ flexShrink: 0, width: 120 }}>
+            <VideoCard {...c} small />
+          </div>
+        ))}
+      </div>
+
+      {/* Right side - video columns (desktop only) */}
       <div 
         style={{ 
           position: 'relative', 
