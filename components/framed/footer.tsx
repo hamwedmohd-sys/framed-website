@@ -41,12 +41,12 @@ export function Footer() {
         }}
         className="max-md:flex-col max-md:gap-10 max-md:pb-10"
       >
-        <div>
+        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start' }}>
           <img 
             src="/images/framed-logo.png" 
             alt="FRAMED" 
-            style={{ height: 360, width: 'auto' }}
-            className="max-md:h-48"
+            style={{ height: 240, width: 'auto' }}
+            className="max-md:h-32"
           />
           <div 
             style={{ 
@@ -54,7 +54,7 @@ export function Footer() {
               letterSpacing: '2.5px', 
               textTransform: 'uppercase', 
               color: 'rgba(255,255,255,0.18)', 
-              marginTop: 12 
+              marginTop: 8 
             }}
           >
             Strategy · Content · AI · Management
