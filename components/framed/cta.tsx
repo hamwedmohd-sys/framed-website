@@ -47,7 +47,8 @@ export function CTA() {
         background: '#080808', 
         padding: '100px 60px', 
         position: 'relative', 
-        overflow: 'hidden' 
+        overflow: 'hidden',
+        textAlign: 'center'
       }}
       className="max-md:px-5 max-md:py-12"
     >
@@ -74,8 +75,8 @@ export function CTA() {
         }}
         className="max-md:text-3xl max-md:tracking-[-1px]"
       >
-        Ready to become<br />
-        <em style={{ color: '#ed3428', fontStyle: 'italic' }}>the content?</em>
+        Let&apos;s make you<br />
+        <span style={{ color: '#ed3428' }}>viral today.</span>
       </h2>
       
       <p 
@@ -83,8 +84,10 @@ export function CTA() {
           fontSize: 14, 
           color: 'rgba(255,255,255,0.3)', 
           lineHeight: 1.8, 
-          maxWidth: 340, 
-          marginBottom: 40 
+          maxWidth: 400, 
+          marginBottom: 40,
+          marginLeft: 'auto',
+          marginRight: 'auto'
         }}
       >
         Book a discovery call. We&apos;ll walk you through exactly how we&apos;d approach your brand — strategy first, no commitments.
@@ -132,11 +135,11 @@ export function CTA() {
       <div 
         style={{ 
           marginTop: 60, 
-          display: 'grid', 
-          gridTemplateColumns: 'repeat(3, 1fr)', 
-          gap: 40 
+          display: 'flex', 
+          justifyContent: 'center',
+          gap: 60 
         }}
-        className="max-md:grid-cols-1 max-md:gap-6"
+        className="max-md:flex-col max-md:gap-6 max-md:items-center"
       >
         <div>
           <div 
