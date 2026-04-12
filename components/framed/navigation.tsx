@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import gsap from 'gsap'
 
-const navLinks = ['Services', 'Results', 'Process', 'Contact']
+const navLinks = ['Services', 'Results', 'Clients', 'Process', 'Contact']
 
 export function Navigation() {
   const navRef = useRef<HTMLElement>(null)

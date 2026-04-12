@@ -9,6 +9,7 @@ import { Ticker } from '@/components/framed/ticker'
 import { HookStatement } from '@/components/framed/hook-statement'
 import { VideoShowcase } from '@/components/framed/video-showcase'
 import { SocialProof } from '@/components/framed/social-proof'
+import { Clients } from '@/components/framed/clients'
 import { Services } from '@/components/framed/services'
 import { Process } from '@/components/framed/process'
 import { QuoteBand } from '@/components/framed/quote-band'
@@ -49,6 +50,7 @@ export default function HomePage() {
           <HookStatement />
           <VideoShowcase />
           <SocialProof />
+          <Clients />
           <Services />
           <Process />
           <QuoteBand />
