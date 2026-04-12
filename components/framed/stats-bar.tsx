@@ -2,9 +2,9 @@
 
 const stats = [
   { num: '1B+', label: 'Organic Views' },
-  { num: '100+', label: 'Clients Served' },
-  { num: '0', label: 'Paid Ads. Ever.' },
-  { num: 'KSA+UAE', label: 'Primary Markets' }
+  { num: '100+', label: 'Clients' },
+  { num: '0', label: 'Paid Ads' },
+  { num: 'KSA+UAE', label: 'Markets' }
 ]
 
 export function StatsBar() {
@@ -14,9 +14,10 @@ export function StatsBar() {
         display: 'grid',
         gridTemplateColumns: 'repeat(4, 1fr)',
         background: '#0d0d0d',
-        borderTop: '1px solid rgba(255,255,255,0.06)'
+        borderTop: '1px solid rgba(255,255,255,0.06)',
+        overflow: 'hidden'
       }}
-      className="max-md:grid-cols-2"
+      className="max-md:grid-cols-4"
     >
       {stats.map((s, i) => (
         <div 
@@ -26,10 +27,10 @@ export function StatsBar() {
             textAlign: 'center',
             borderRight: i < 3 ? '1px solid rgba(255,255,255,0.06)' : 'none'
           }}
-          className="max-md:border-b max-md:border-[rgba(255,255,255,0.06)] max-md:py-5 max-md:px-4"
+          className="max-md:py-4 max-md:px-2"
         >
           <div 
-            className="stat-num max-md:text-2xl"
+            className="stat-num max-md:text-lg"
             style={{ 
               fontFamily: 'var(--font-syne), Syne, sans-serif', 
               fontSize: 32, 
@@ -47,7 +48,7 @@ export function StatsBar() {
               textTransform: 'uppercase', 
               marginTop: 4 
             }}
-            className="max-md:text-[9px] max-md:tracking-[1.5px]"
+            className="max-md:text-[8px] max-md:tracking-[1px]"
           >
             {s.label}
           </div>

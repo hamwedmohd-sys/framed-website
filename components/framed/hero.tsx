@@ -76,12 +76,11 @@ export function Hero() {
             color: '#fff',
             marginBottom: 20
           }}
-          className="text-[clamp(42px,12vw,110px)] max-md:text-[clamp(38px,11vw,60px)] max-md:leading-[0.95] max-md:tracking-[-2px]"
+          className="text-[clamp(42px,12vw,110px)] max-md:text-[clamp(32px,9vw,48px)] max-md:leading-[1] max-md:tracking-[-1px]"
         >
           <span className="hero-line" style={{ display: 'block' }}>WE ARE</span>
-          <span className="hero-line" style={{ display: 'block' }}>
-            THE <span style={{ color: '#ed3428' }}>CONTENT.</span>
-          </span>
+          <span className="hero-line" style={{ display: 'block' }}>THE</span>
+          <span className="hero-line" style={{ display: 'block', color: '#ed3428' }}>CONTENT.</span>
         </h1>
 
         {/* Sub */}
