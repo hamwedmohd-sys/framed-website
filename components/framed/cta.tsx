@@ -134,14 +134,14 @@ export function CTA() {
       {/* Contact info */}
       <div 
         style={{ 
-          marginTop: 60, 
+          marginTop: 80, 
           display: 'flex', 
-          justifyContent: 'center',
-          gap: 120 
+          justifyContent: 'space-between',
+          alignItems: 'flex-start'
         }}
         className="max-md:flex-col max-md:gap-8 max-md:items-center"
       >
-        <div>
+        <div style={{ textAlign: 'left' }} className="max-md:text-center">
           <div 
             style={{ 
               fontSize: 9, 
@@ -164,7 +164,7 @@ export function CTA() {
             info@framedagency.ae
           </a>
         </div>
-        <div>
+        <div style={{ textAlign: 'center' }}>
           <div 
             style={{ 
               fontSize: 9, 
@@ -187,7 +187,7 @@ export function CTA() {
             +966 50 484 1198
           </a>
         </div>
-        <div>
+        <div style={{ textAlign: 'right' }} className="max-md:text-center">
           <div 
             style={{ 
               fontSize: 9, 
