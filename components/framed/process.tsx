@@ -46,7 +46,7 @@ export function Process() {
           alignItems: 'center', 
           marginBottom: 70 
         }}
-        className="max-md:grid-cols-1 max-md:gap-6 max-md:mb-12"
+        className="max-md:grid-cols-1 max-md:gap-4 max-md:mb-10"
       >
         <div>
           <div 
@@ -77,7 +77,10 @@ export function Process() {
             Brief to <em style={{ color: '#ed3428', fontStyle: 'italic' }}>viral.</em>
           </h2>
         </div>
-        <p style={{ fontSize: 15, color: '#7a7a7a', lineHeight: 1.85 }}>
+        <p 
+          style={{ fontSize: 15, color: '#7a7a7a', lineHeight: 1.85 }}
+          className="max-md:text-sm max-md:leading-relaxed"
+        >
           A clear, proven process that delivers consistent results every single month — for every client, in every industry.
         </p>
       </div>
@@ -112,7 +115,7 @@ export function Process() {
             gridTemplateColumns: 'repeat(4, 1fr)', 
             gap: 24 
           }}
-          className="max-md:grid-cols-1 max-md:gap-10"
+          className="max-md:grid-cols-2 max-md:gap-6"
         >
           {steps.map(s => (
             <div 

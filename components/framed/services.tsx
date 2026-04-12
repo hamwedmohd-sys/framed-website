@@ -26,7 +26,7 @@ export function Services() {
           alignItems: 'flex-end', 
           marginBottom: 60 
         }}
-        className="max-md:grid-cols-1 max-md:gap-6"
+        className="max-md:grid-cols-1 max-md:gap-4 max-md:mb-10"
       >
         <div>
           <div 
@@ -57,7 +57,10 @@ export function Services() {
             What we do.
           </h2>
         </div>
-        <p style={{ fontSize: 15, color: 'rgba(255,255,255,0.35)', lineHeight: 1.85 }}>
+        <p 
+          style={{ fontSize: 15, color: 'rgba(255,255,255,0.35)', lineHeight: 1.85 }}
+          className="max-md:text-sm max-md:leading-relaxed"
+        >
           From content strategy to AI-powered lead generation — everything your brand needs to dominate TikTok and Instagram, organically.
         </p>
       </div>
