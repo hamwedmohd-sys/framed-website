@@ -45,7 +45,8 @@ export function Footer() {
           <img 
             src="/images/framed-logo.png" 
             alt="FRAMED" 
-            style={{ height: 100, width: 'auto' }}
+            style={{ height: 120, width: 'auto' }}
+            className="max-md:h-24"
           />
           <div 
             style={{ 

@@ -50,8 +50,8 @@ export function Navigation() {
           <img 
             src="/images/framed-icon.png" 
             alt="FRAMED" 
-            style={{ height: 48, width: 'auto' }}
-            className="max-md:h-10"
+            style={{ height: 56, width: 'auto' }}
+            className="max-md:h-12"
           />
         </a>
 

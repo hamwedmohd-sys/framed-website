@@ -4,39 +4,29 @@ export function QuoteBand() {
   return (
     <div 
       style={{
-        background: 'linear-gradient(140deg, #322b73 0%, #604888 55%, #9e2d6a 100%)',
-        padding: '100px 60px',
-        textAlign: 'center'
+        background: '#000000',
+        padding: '120px 60px',
+        textAlign: 'center',
+        borderTop: '1px solid rgba(255,255,255,0.04)',
+        borderBottom: '1px solid rgba(255,255,255,0.04)'
       }}
-      className="max-md:px-5 max-md:py-12"
+      className="max-md:px-5 max-md:py-16"
     >
-      <blockquote 
+      <h2 
         style={{
           fontFamily: 'var(--font-syne), Syne, sans-serif',
-          fontSize: 'clamp(24px, 4vw, 52px)',
-          fontWeight: 700,
+          fontSize: 'clamp(32px, 5vw, 72px)',
+          fontWeight: 800,
           color: '#fff',
-          lineHeight: 1.2,
-          maxWidth: 900,
-          margin: '0 auto 20px',
-          letterSpacing: '-0.5px',
-          fontStyle: 'italic'
+          lineHeight: 1.1,
+          maxWidth: 1000,
+          margin: '0 auto',
+          letterSpacing: '-2px'
         }}
       >
-        Ads get skipped. Content gets shared.<br />
-        <span style={{ color: '#ed3428' }}>We make content that spreads.</span>
-      </blockquote>
-      <div 
-        style={{ 
-          fontSize: 10, 
-          letterSpacing: '3px', 
-          textTransform: 'uppercase', 
-          color: 'rgba(255,255,255,0.5)', 
-          marginTop: 30
-        }}
-      >
-        100% ORGANIC · NO PAID ADS · 1,000,000,000+ VIEWS GENERATED
-      </div>
+        Stop watching others go viral.<br />
+        <span style={{ color: '#ed3428' }}>It&apos;s your turn.</span>
+      </h2>
     </div>
   )
 }
