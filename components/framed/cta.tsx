@@ -137,9 +137,9 @@ export function CTA() {
           marginTop: 60, 
           display: 'flex', 
           justifyContent: 'center',
-          gap: 60 
+          gap: 120 
         }}
-        className="max-md:flex-col max-md:gap-6 max-md:items-center"
+        className="max-md:flex-col max-md:gap-8 max-md:items-center"
       >
         <div>
           <div 
@@ -200,7 +200,7 @@ export function CTA() {
             Website
           </div>
           <a 
-            href="https://app.framedx.co" 
+            href="https://framedx.co" 
             target="_blank"
             rel="noopener noreferrer"
             style={{ 
@@ -209,7 +209,7 @@ export function CTA() {
               textDecoration: 'none' 
             }}
           >
-            app.framedx.co
+            framedx.co
           </a>
         </div>
       </div>
