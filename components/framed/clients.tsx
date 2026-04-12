@@ -237,8 +237,7 @@ export function Clients() {
                 width: '100%',
                 height: 'auto',
                 maxWidth: 1000,
-                objectFit: 'contain',
-                filter: 'invert(1)'
+                objectFit: 'contain'
               }}
             />
           </div>
@@ -259,8 +258,7 @@ export function Clients() {
                 width: '100%',
                 height: 'auto',
                 maxWidth: 900,
-                objectFit: 'contain',
-                filter: 'invert(1)'
+                objectFit: 'contain'
               }}
             />
           </div>
