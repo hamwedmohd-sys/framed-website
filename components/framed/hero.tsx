@@ -35,7 +35,7 @@ export function Hero() {
         gridTemplateColumns: '1fr 1fr',
         paddingTop: 72
       }}
-      className="max-lg:grid-cols-1 max-lg:min-h-[auto]"
+      className="max-md:grid-cols-1 max-md:min-h-[auto]"
     >
       {/* Left side - text */}
       <div 
@@ -169,9 +169,9 @@ export function Hero() {
         </div>
       </div>
 
-      {/* Mobile video row - horizontal scroll */}
+      {/* Mobile video row - horizontal scroll (only on mobile) */}
       <div 
-        className="lg:hidden overflow-x-auto pb-4 px-5 -mx-5"
+        className="md:hidden overflow-x-auto pb-4 px-5"
         style={{
           display: 'flex',
           gap: 12,
@@ -187,14 +187,14 @@ export function Hero() {
         ))}
       </div>
 
-      {/* Right side - video columns (desktop only) */}
+      {/* Right side - video columns (shows on md and up) */}
       <div 
         style={{ 
           position: 'relative', 
           overflow: 'hidden',
           minHeight: 600
         }}
-        className="max-lg:hidden"
+        className="max-md:hidden"
       >
         {/* Dark overlay — left fade + bottom fade */}
         <div 
