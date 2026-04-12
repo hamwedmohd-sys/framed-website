@@ -32,10 +32,10 @@ export function Hero() {
       style={{
         minHeight: '100svh',
         display: 'grid',
-        gridTemplateColumns: '1fr 1fr',
-        paddingTop: 72
+        gridTemplateColumns: '55% 45%',
+        paddingTop: 80
       }}
-      className="max-md:grid-cols-1 max-md:min-h-[auto]"
+      className="max-md:grid-cols-1 max-md:min-h-[auto] max-md:pt-20"
     >
       {/* Left side - text */}
       <div 
@@ -43,9 +43,9 @@ export function Hero() {
           display: 'flex', 
           flexDirection: 'column', 
           justifyContent: 'center', 
-          padding: '80px 60px' 
+          padding: '40px 60px 60px' 
         }}
-        className="max-md:px-5 max-md:py-10 max-md:pt-6"
+        className="max-md:px-5 max-md:py-10"
       >
         {/* Kicker */}
         <div 
@@ -174,8 +174,7 @@ export function Hero() {
       <div 
         style={{ 
           position: 'relative', 
-          overflow: 'hidden',
-          minHeight: 600
+          overflow: 'hidden'
         }}
         className="max-md:hidden"
       >
@@ -186,23 +185,30 @@ export function Hero() {
             inset: 0,
             zIndex: 10,
             background: `
-              linear-gradient(to right, #080808 0%, rgba(8,8,8,0.15) 35%, rgba(8,8,8,0.15) 65%, #080808 100%),
-              linear-gradient(to top, #080808 0%, transparent 30%)
+              linear-gradient(to right, #080808 0%, transparent 20%, transparent 80%, #080808 100%),
+              linear-gradient(to top, #080808 0%, transparent 20%),
+              linear-gradient(to bottom, #080808 0%, transparent 15%)
             `,
             pointerEvents: 'none'
           }} 
         />
 
-        {/* Two columns for better performance */}
-        <div style={{ display: 'flex', gap: 12, padding: '0 20px', height: '100%', justifyContent: 'flex-end' }}>
+        {/* Two columns */}
+        <div style={{ 
+          display: 'flex', 
+          gap: 14, 
+          height: '100%', 
+          justifyContent: 'center',
+          alignItems: 'flex-start',
+          paddingTop: 20
+        }}>
           {/* Column 1 — speed 25s */}
           <div 
             style={{ 
               display: 'flex', 
               flexDirection: 'column', 
-              gap: 12, 
-              animation: 'scrollUp 25s linear infinite',
-              flexShrink: 0
+              gap: 14, 
+              animation: 'scrollUp 25s linear infinite'
             }}
           >
             {[clients[0], clients[1], clients[2], clients[3], clients[0], clients[1], clients[2], clients[3]].map((c, i) => (
@@ -215,10 +221,9 @@ export function Hero() {
             style={{ 
               display: 'flex', 
               flexDirection: 'column', 
-              gap: 12, 
+              gap: 14, 
               animation: 'scrollUp 20s linear infinite',
-              marginTop: -80,
-              flexShrink: 0
+              marginTop: -60
             }}
           >
             {[clients[4], clients[5], clients[6], clients[7], clients[4], clients[5], clients[6], clients[7]].map((c, i) => (
